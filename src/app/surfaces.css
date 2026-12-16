@@ -1,0 +1,407 @@
+.stack,
+dialog[open],
+.rail {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+.box,
+dialog {
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bar);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.pad,
+dialog {
+  padding: 22px;
+}
+dialog {
+  margin: auto;
+  width: min(470px, 94%);
+  color: var(--text);
+  background: var(--card);
+}
+dialog::backdrop {
+  background: #050508bc;
+}
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 26px;
+  align-items: start;
+}
+.narrow {
+  max-width: 740px;
+  margin: auto;
+}
+.banner {
+  background: #161123;
+  border: 1px solid #35274e;
+  border-radius: 12px;
+  isolation: isolate;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 28px;
+  color: #fafafa;
+}
+.banner > svg {
+  height: 100%;
+  width: 58%;
+  position: absolute;
+  right: 0;
+  top: 0;
+  z-index: -1;
+  mask-image: linear-gradient(to right, transparent, #000 35%);
+}
+.banner > div {
+  padding: 26px 32px;
+}
+.banner h1 {
+  font-size: 29px;
+  font-weight: 650;
+  line-height: 1.3;
+}
+.banner h1 span {
+  color: #b290ff;
+}
+.banner p {
+  color: #c1b9d0;
+  font-size: 15px;
+  margin: 5px 0 19px;
+}
+.toolbar h1 {
+  font-size: 21px;
+}
+.toolbar h1 svg,
+.book {
+  width: 19px;
+  height: 19px;
+}
+.toolbar h1 svg,
+.book,
+.numbers,
+.byline,
+.rank > .mono {
+  color: var(--muted);
+}
+.repoCard {
+  padding: 18px 21px;
+  transition: border-color 0.2s;
+}
+.repoCard:hover {
+  border-color: color-mix(in srgb, var(--border), var(--soft) 38%);
+}
+.repoLink {
+  color: var(--violet);
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+}
+.repoLink:hover,
+.prose a:hover {
+  text-decoration: underline;
+}
+.repoLink span {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 400;
+}
+.byline.row {
+  gap: 6px;
+  margin: 1px 0 0 28px;
+  font-size: 12px;
+}
+.byline .ghost {
+  width: 14px;
+  height: 14px;
+  filter: grayscale(1);
+  margin: 0;
+}
+.repoCard p {
+  color: color-mix(in srgb, var(--text) 83%, var(--muted));
+  margin: 12px 0 15px;
+}
+.cardMeta {
+  margin-top: 14px;
+  font-size: 12px;
+}
+.lang.row {
+  gap: 7px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.lang i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.tags.row {
+  gap: 6px;
+}
+.tags a {
+  color: var(--violet);
+  background: var(--tint);
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 5px;
+  padding: 2px 8px;
+}
+.tags a:hover {
+  box-shadow: 0 0 0 1px var(--violet);
+}
+.numbers.row {
+  margin-left: auto;
+  gap: 15px;
+}
+.numbers > * {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  white-space: nowrap;
+}
+.numbers svg,
+.rank svg,
+button.small svg {
+  width: 14px;
+  height: 14px;
+}
+.rail {
+  background: var(--rail);
+  padding: 19px 20px;
+  font-size: 13px;
+  gap: 13px;
+}
+.rail h3 {
+  margin-bottom: 3px;
+}
+.rail h3 svg {
+  color: var(--violet);
+  width: 18px;
+  height: 18px;
+}
+.rank b {
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.rank small {
+  gap: 5px;
+}
+.rank > .mono {
+  min-width: 17px;
+  font-size: 12px;
+}
+.empty {
+  padding: 55px 15px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  gap: 12px;
+}
+.empty > svg {
+  width: 32px;
+  height: 32px;
+  color: var(--violet);
+}
+.skeleton {
+  height: 148px;
+  border-radius: 10px;
+  background: var(--bar);
+  animation: pulse 1.5s alternate infinite;
+}
+@keyframes pulse {
+  to {
+    background: var(--high);
+  }
+}
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+}
+label small {
+  font-weight: 400;
+  margin-left: 5px;
+}
+label :is(input:not([type="checkbox"]), textarea, select),
+main form.row input,
+main select,
+.pathInput {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin-top: 6px;
+  background: var(--bg);
+  padding: 8px 11px;
+  border: 1px solid color-mix(in srgb, var(--border) 87%, var(--soft));
+  font-size: 14px;
+  border-radius: 7px;
+  font-weight: 400;
+}
+main select {
+  width: auto;
+  max-width: 100%;
+  font-size: 13px;
+  margin: 0;
+  background: var(--card);
+  padding: 7px 9px;
+}
+main form.row input {
+  margin: 0;
+  flex: 1;
+  min-width: 140px;
+}
+textarea {
+  resize: vertical;
+  min-height: 95px;
+}
+.check {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 400;
+}
+input[type="checkbox"] {
+  accent-color: #8b5cf6;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+.split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+.notice {
+  background: var(--tint);
+  color: var(--violet);
+  border-radius: 7px;
+  padding: 13px;
+  font-size: 13px;
+}
+.warning {
+  color: var(--red);
+}
+.drop {
+  border: 1px dashed var(--soft);
+  text-align: center;
+  padding: 25px 15px;
+  border-radius: 8px;
+}
+.drop .row {
+  justify-content: center;
+  margin-top: 10px;
+}
+.line {
+  padding: 13px 17px;
+  overflow-wrap: anywhere;
+}
+.line + .line {
+  border-top: 1px solid var(--border);
+}
+.tabs {
+  border-bottom: 1px solid var(--border);
+  overflow: auto;
+  gap: 22px !important;
+}
+.tabs a {
+  white-space: nowrap;
+  padding: 10px 3px;
+  color: var(--muted);
+  border-bottom: 2px solid transparent;
+}
+.tabs a.active {
+  color: var(--text);
+  border-color: #8b5cf6;
+}
+.tabs a:hover {
+  color: var(--violet);
+}
+.repoCard .byline {
+  overflow-wrap: anywhere;
+  flex-wrap: wrap;
+}
+.repoCard .repoLink {
+  min-width: 0;
+}
+@media (max-width: 990px) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr) 246px;
+    gap: 16px;
+  }
+  .rail {
+    padding: 15px;
+  }
+}
+@media (max-width: 850px) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .banner > svg {
+    width: 64%;
+  }
+  .banner > div {
+    padding: 22px;
+  }
+}
+@media (max-width: 620px) {
+  .banner > svg {
+    height: 92px;
+    width: 175px;
+    top: auto;
+    bottom: 0;
+    mask-image:
+      linear-gradient(90deg, transparent, #000 32%),
+      linear-gradient(transparent, #000 35%);
+    mask-composite: intersect;
+  }
+  .banner > div {
+    padding: 19px 15px;
+  }
+  .banner h1 {
+    font-size: 21px;
+  }
+  .banner p {
+    font-size: 13px;
+    margin-bottom: 26px;
+  }
+  .repoCard,
+  .pad,
+  dialog {
+    padding: 15px;
+  }
+  .repoLink {
+    font-size: 15px;
+  }
+  .toolbar .push,
+  .numbers.row {
+    margin-left: 0;
+  }
+  .numbers.row {
+    width: 100%;
+  }
+  .toolbar h1 {
+    width: 100%;
+  }
+  .split {
+    grid-template-columns: 1fr;
+  }
+  .toolbar select {
+    font-size: 12px;
+  }
+  .line {
+    padding: 12px;
+  }
+  .tabs {
+    gap: 15px !important;
+  }
+  .byline.row {
+    margin-left: 0;
+  }
+}

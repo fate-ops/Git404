@@ -1,0 +1,69 @@
+{
+  "name": "git404",
+  "version": "1.0.0",
+  "description": "Anonymous public code sharing",
+  "scripts": {
+    "dev": "next dev",
+    "demo": "node scripts/demo.mjs",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "next typegen && tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run tests/core.test.ts",
+    "test:e2e": "playwright test",
+    "postinstall": "node scripts/monaco.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fate-ops/Git404.git"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/fate-ops/Git404/issues"
+  },
+  "homepage": "https://github.com/fate-ops/Git404#readme",
+  "dependencies": {
+    "@monaco-editor/react": "^4.7.0",
+    "@supabase/supabase-js": "^2.120.1",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "diff": "^9.0.0",
+    "geist": "^1.10.0",
+    "highlight.js": "^11.13.0",
+    "jszip": "^3.10.2",
+    "lucide-react": "^1.93.0",
+    "monaco-editor": "^0.58.0",
+    "next": "^16.5.2",
+    "postgres": "^4.3.0",
+    "radix-ui": "^1.8.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.93.0",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "server-only": "^0.0.1",
+    "sonner": "^2.0.8",
+    "tailwind-merge": "^3.7.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@playwright/test": "^1.66.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.2",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "overrides": {
+    "dompurify": "^3.5.1"
+  }
+}
